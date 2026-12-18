@@ -1,93 +1,93 @@
 # Muhammed Salih Atiç
 
-[Türkçe](https://github.com/ymsalih) | **English**
+**Türkçe** | [English](https://github.com/ymsalih/ymsalih/blob/main/README.en.md)
 
-**Software Engineering Student, Fırat University, Türkiye**
+**Yazılım Mühendisliği Öğrencisi, Fırat Üniversitesi**
 
-I analyze complex problems and turn them into reliable, user-focused software products. My projects range from mobile apps and web platforms to backend services and AI systems, and I always choose the technology to fit the problem.
+Karmaşık problemleri analiz ediyor, güvenilir ve kullanıcı odaklı yazılım ürünlerine dönüştürüyorum. Mobil uygulamalardan web platformlarına, backend servislerinden yapay zekâ sistemlerine kadar farklı alanlarda proje geliştirdim. Teknolojiyi her zaman problemin ihtiyacına göre seçiyorum.
 
-I have completed internships at Microsoft Türkiye, TEİAŞ and ISETIA Teknoloji. Octopus English, the English learning app I developed, is live on the App Store and Google Play. I manage every stage of the product, from development and subscriptions to security and store releases.
+Microsoft Türkiye, TEİAŞ ve ISETIA Teknoloji'de staj yaptım. Geliştirdiğim İngilizce öğrenme uygulaması Octopus English, App Store ve Google Play'de yayında. Geliştirmeden abonelik altyapısına, güvenlikten mağaza süreçlerine kadar ürünün tüm aşamalarını yürütüyorum.
 
-AI is the field I'm most curious about and keep investing in. I work with RAG systems and large language models, and integrate them into products with security, cost and user experience in mind.
+Yapay zekâ, en çok merak ettiğim ve kendimi sürekli geliştirdiğim alan. RAG sistemleri ve büyük dil modelleriyle çalışıyor, bu teknolojileri güvenlik, maliyet ve kullanıcı deneyimini birlikte gözeterek ürünlere entegre ediyorum.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Muhammed_Salih_Ati%C3%A7-1f2937?style=flat-square)](https://www.linkedin.com/in/muhammed-salih-ati%C3%A7-343729296/)
-[![Email](https://img.shields.io/badge/Email-salihatic%40gmail.com-1f2937?style=flat-square&logo=gmail&logoColor=white)](mailto:salihatic@gmail.com)
+[![E-posta](https://img.shields.io/badge/E--posta-salihatic%40gmail.com-1f2937?style=flat-square&logo=gmail&logoColor=white)](mailto:salihatic@gmail.com)
 [![App Store](https://img.shields.io/badge/App_Store-Octopus_English-1f2937?style=flat-square&logo=appstore&logoColor=white)](https://apps.apple.com/tr/app/id6806376062)
 [![Google Play](https://img.shields.io/badge/Google_Play-Octopus_English-1f2937?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.owlish.app)
 
-## Featured projects
+## Öne çıkan projeler
 
 ### Octopus English
 
-My English learning app for Turkish speakers, live on the App Store and Google Play in Türkiye.
+Türkçe konuşanlar için geliştirdiğim İngilizce öğrenme uygulaması. Türkiye'de App Store ve Google Play'de yayında.
 
-- **Learning:** vocabulary review, AI chat practice, stories, pronunciation checking and photo translation
-- **Product:** one Flutter codebase for iOS and Android, with subscriptions through RevenueCat
-- **Security:** after a bot attack drained a translation API quota in one day, I moved API keys to the server and added request verification, usage quotas and budget alerts
+- **Öğrenme:** kelime tekrarı, yapay zekâ ile sohbet pratiği, hikâyeler, telaffuz kontrolü ve fotoğraftan çeviri
+- **Ürün:** iOS ve Android için tek Flutter kod tabanı, RevenueCat ile abonelik sistemi
+- **Güvenlik:** bir bot saldırısı çeviri API'sinin kotasını bir günde tüketince API anahtarlarını sunucuya taşıdım; istek doğrulama, kullanım kotaları ve bütçe uyarıları ekledim
 
 `Flutter` `Dart` `Firebase` `Gemini` `Google Cloud TTS` `RevenueCat`
 
-### Offline RAG Assistant | Microsoft Türkiye
+### [Çevrimdışı RAG Asistanı](https://github.com/ymsalih/foundry-local-rag) | Microsoft Türkiye
 
-An AI assistant that answers questions from documents without an internet connection, built during my Microsoft Türkiye internship.
+Microsoft Türkiye stajımda geliştirdiğim, belgelerden internet bağlantısı olmadan soru yanıtlayan yapay zekâ asistanı.
 
-- **Privacy:** the language model runs on the device with Foundry Local, so data never leaves it
-- **Retrieval:** processes documents, stores their embeddings in SQLite and finds relevant content by cosine similarity
-- **Accuracy:** grounds answers in the source documents to reduce hallucinations
+- **Gizlilik:** Phi-3.5 Mini ve Qwen3 Embedding modelleri Foundry Local ile cihazda çalışıyor, belgeler dışarı çıkmıyor
+- **Arama:** PDF, Word ve metin dosyalarını parçalayıp SQLite'ta saklıyor; kosinüs benzerliğini hazır vektör veritabanı kullanmadan kendim yazdım
+- **Doğruluk:** yalnızca belgelerdeki bilgiye dayanması, yanıt belgede yoksa bunu belirtmesi için yönlendiriliyor
 
-`Python` `Foundry Local` `RAG` `SQLite`
+`Python` `Foundry Local` `Phi-3.5 Mini` `SQLite` `Streamlit`
 
-### Mynet News Chatbot
+### [Mynet Haber Chatbotu](https://github.com/ymsalih/Mynet_chatbot)
 
-A RAG-based chat app that answers questions using news content.
+Haberleri RSS kaynaklarından kendisi toplayan ve soruları kaynak linkleriyle yanıtlayan RAG asistanı.
 
-- **Answers:** finds the relevant news in a vector database and turns it into a response with Gemma 3
-- **Architecture:** LangChain for the RAG flow, a Google Colab backend and a Streamlit interface
+- **Veri:** arka planda 25 dakikada bir yeni haberleri çekiyor, temizliyor ve ChromaDB'ye ekliyor
+- **Arama:** vektör aramasını BM25 ile birleştiriyor, sonuçları cross-encoder ile yeniden sıralıyor
+- **Mimari:** FastAPI arka ucu, Gradio arayüzü ve yanıt üretimi için Gemini 2.5 Flash
 
-`Python` `Gemma 3` `LangChain` `Streamlit`
+`Python` `FastAPI` `ChromaDB` `Gemini` `Gradio`
 
-## Other projects
+## Diğer projeler
 
-| Project | What it does | Built with |
+| Proje | Ne yapıyor? | Teknolojiler |
 | --- | --- | --- |
-| **AI News Assistant** | Collects news from RSS feeds and answers questions about it, using hybrid search (vector + BM25) and cross-encoder reranking. | Python, FastAPI, ChromaDB, Gemini |
-| **Field Service SaaS** | Helps a technical service company track its daily jobs and field operations. | Next.js, Supabase, PostgreSQL |
-| **[Raman Petrol](https://github.com/YerdemA/raman-petrol)** | A scroll-driven 3D website that follows oil from the well to the refinery. Built by our team in a 4-hour hackathon, where it placed 1st of 31 teams. | React Three Fiber, Three.js, GSAP |
+| **Saha Servis Yönetimi SaaS** | Bir teknik servis firmasının günlük işlerini ve saha operasyonlarını takip etmesini sağlıyor. | Next.js, Supabase, PostgreSQL |
+| **[Raman Petrol](https://github.com/YerdemA/raman-petrol)** | Sayfa kaydırıldıkça petrolün kuyudan rafineriye yolculuğunu anlatan 3D web sitesi. Ekibimizle 4 saatlik bir hackathonda geliştirdik ve 31 takım arasında 1. olduk. | React Three Fiber, Three.js, GSAP |
 
-## Experience
+## Deneyim
 
-| Period | Company | Focus |
+| Dönem | Kurum | Odak |
 | --- | --- | --- |
-| Aug – Sep 2026 | **Microsoft Türkiye**, AI Innovators Internship Program | Offline RAG assistant running on local language models |
-| Jun – Aug 2026 | **TEİAŞ** (Turkish Electricity Transmission Corporation), Software Engineering Intern | Enterprise IT systems, maintenance and technical documentation |
-| Jun – Aug 2025 | **ISETIA Teknoloji**, Software Development Intern | Task management web app with user roles, in ASP.NET Core |
+| Ağu – Eyl 2026 | **Microsoft Türkiye**, AI Innovators Internship Program | Yerel dil modelleriyle çalışan çevrimdışı RAG asistanı |
+| Haz – Ağu 2026 | **TEİAŞ**, Yazılım Mühendisliği Stajyeri | Kurumsal BT sistemleri, bakım ve teknik dokümantasyon |
+| Haz – Ağu 2025 | **ISETIA Teknoloji**, Yazılım Geliştirme Stajyeri | ASP.NET Core ile kullanıcı rolleri içeren görev yönetimi uygulaması |
 
-I also deliver freelance projects for clients on Fiverr.
+Fiverr üzerinden müşterilere freelance projeler de teslim ediyorum.
 
-## Technologies I work with
+## Kullandığım teknolojiler
 
-**AI**<br>
+**Yapay zekâ**<br>
 ![Python](https://img.shields.io/badge/Python-1f2937?style=flat-square&logo=python&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1f2937?style=flat-square&logo=langchain&logoColor=white)
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-1f2937?style=flat-square)
 ![Gemini API](https://img.shields.io/badge/Gemini_API-1f2937?style=flat-square&logo=googlegemini&logoColor=white)
 ![Foundry Local](https://img.shields.io/badge/Foundry_Local-1f2937?style=flat-square)
 
-**Mobile and web**<br>
+**Mobil ve web**<br>
 ![Flutter](https://img.shields.io/badge/Flutter-1f2937?style=flat-square&logo=flutter&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-1f2937?style=flat-square&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-1f2937?style=flat-square&logo=react&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-1f2937?style=flat-square&logo=typescript&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-1f2937?style=flat-square&logo=tailwindcss&logoColor=white)
 
-**Backend and data**<br>
+**Backend ve veri**<br>
 ![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-1f2937?style=flat-square&logo=dotnet&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-1f2937?style=flat-square&logo=fastapi&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-1f2937?style=flat-square&logo=firebase&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-1f2937?style=flat-square&logo=supabase&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1f2937?style=flat-square&logo=postgresql&logoColor=white)
 
-## Let's talk
+## İletişim
 
-I graduate in May 2027.
-Reach me on [LinkedIn](https://www.linkedin.com/in/muhammed-salih-ati%C3%A7-343729296/) or at [salihatic@gmail.com](mailto:salihatic@gmail.com).
+Mayıs 2027'de mezun oluyorum.
+Bana [LinkedIn](https://www.linkedin.com/in/muhammed-salih-ati%C3%A7-343729296/) üzerinden ya da [salihatic@gmail.com](mailto:salihatic@gmail.com) adresinden ulaşabilirsiniz.
